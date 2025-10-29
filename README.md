@@ -1,1 +1,0 @@
-# Amazon_collectible_project
